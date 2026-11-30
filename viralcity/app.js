@@ -1,7 +1,7 @@
 /* Viral City: desenha a cidade do topo, monta as notas de window.NOTAS (notas.js) e só toca o clipe que está na tela. */
 (function () {
   "use strict";
-  var INSTAGRAM = "https://www.instagram.com/viralcity.jogo/";
+  var INSTAGRAM = "https://www.instagram.com/fabricadeconteudo.dark/";
   var MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 
   /* ---------- a silhueta da cidade, com janelas acesas (sempre a mesma: sorteio com semente) ---------- */
@@ -68,7 +68,7 @@
       }).join("");
       var link = n.reel
         ? '<a class="botao botao-pequeno" href="' + escapar(n.reel) + '" target="_blank" rel="noopener">Ver o Reel</a>'
-        : '<p class="nota-link">O Reel desta nota sai em breve no <a href="' + INSTAGRAM + '" target="_blank" rel="noopener">@viralcity.jogo</a>.</p>';
+        : '<p class="nota-link">O Reel desta nota sai em breve no <a href="' + INSTAGRAM + '" target="_blank" rel="noopener">@fabricadeconteudo.dark</a>.</p>';
       var mídia = n.clipe
         ? '<video src="' + escapar(n.clipe) + '" poster="' + escapar(n.capa) + '" muted loop playsinline preload="none" data-auto aria-label="Trecho da nota ' + n.numero + '"></video>'
         : '<img src="' + escapar(n.capa) + '" alt="Capa da nota ' + n.numero + '" loading="lazy">';
