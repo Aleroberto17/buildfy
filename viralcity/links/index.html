@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Viral City · links</title>
-<meta name="description" content="Os links do Viral City: a Fábrica de Conteúdo e o curso de vídeos com IA.">
-<meta property="og:title" content="Viral City">
-<meta property="og:description" content="A Fábrica de Conteúdo, o curso de vídeos com IA e o jogo, num lugar só.">
+<title>Fábrica de Conteúdo · links</title>
+<meta name="description" content="Os links da Fábrica de Conteúdo: o programa e o curso de vídeos com IA.">
+<meta property="og:title" content="Fábrica de Conteúdo Dark">
+<meta property="og:description" content="A Fábrica de Conteúdo e o curso de vídeos com IA, num lugar só.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0b1d24">
-<link rel="icon" href="../img/logo.png">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="../fabrica/img/logo-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
   /* As cores e as letras do site do Viral City (../estilo.css), numa página só de links. */
   :root {
@@ -116,6 +116,46 @@
 
   @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
 </style>
+
+<!-- tema-colagem -->
+<style>
+  /* A COLAGEM DA FÁBRICA (preto, papel e vermelho, Anton e Poppins, etiquetas coladas, meio-tom), por cima do estilo de antes */
+  :root {
+    --fundo: #111111; --fundo-2: #1b1b1b; --fundo-3: #242424; --linha: #343434;
+    --laranja: #E5262E; --ambar: #E5262E; --amarelo: #FFFFFF; --branco: #FFFFFF; --verde: #E5262E;
+    --texto: #EDEAE2; --texto-suave: #B8B3A9; --papel: #F2F0EA; --vermelho: #E5262E;
+    --pixel: "Anton", Impact, "Arial Narrow", sans-serif;
+    --corpo: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { background: #111 radial-gradient(rgba(255,255,255,.06) 2px, transparent 2.4px) 0 0 / 14px 14px; }
+  .et { display: inline-block; font-family: var(--pixel); font-weight: 400; text-transform: uppercase; line-height: 1.08; padding: .1em .22em .04em;
+    box-shadow: 0 6px 0 rgba(0,0,0,.45); white-space: nowrap; }
+  .et.branca { background: #fff; color: #111; transform: rotate(-2deg); }
+  .et.vermelha { background: var(--vermelho); color: #fff; transform: rotate(2deg); margin-left: -4px; }
+  .et.papel { background: var(--papel); color: #111; transform: rotate(1.5deg); }
+</style>
+
+<style>
+  .ceu { background: none; height: 300px; overflow: hidden; }
+  .ceu::before { content: ""; position: absolute; left: -10%; right: -10%; top: 60px; height: 120px; background: var(--papel); opacity: .9; transform: rotate(-6deg);
+    clip-path: polygon(0 10%, 6% 0, 14% 9%, 24% 2%, 34% 10%, 45% 0, 56% 8%, 67% 1%, 78% 9%, 89% 2%, 100% 8%, 100% 92%, 90% 100%, 79% 91%, 67% 100%, 55% 92%, 44% 100%, 33% 91%, 22% 100%, 11% 92%, 0 100%); }
+  .ceu::after { display: none; }
+  .sol, .skyline { display: none; }
+  .perfil img { border: 4px solid #fff; outline: 0; border-radius: 50%; image-rendering: auto; box-shadow: 6px 6px 0 #000; }
+  .perfil h1 { font-size: 30px; letter-spacing: .3px; color: #fff; text-shadow: none; display: flex; justify-content: center; flex-wrap: wrap; }
+  .link { border-radius: 0; border: 2px solid #000; box-shadow: 6px 6px 0 #000; }
+  .link:hover, .link:focus-visible { border-color: var(--vermelho); box-shadow: 8px 8px 0 #000; }
+  .link:active { box-shadow: 2px 2px 0 #000; }
+  .link img { border-radius: 0; image-rendering: auto; }
+  .link.destaque { background: var(--vermelho); border-color: #000; box-shadow: 6px 6px 0 #000; }
+  .link.destaque:hover, .link.destaque:focus-visible { border-color: #fff; box-shadow: 8px 8px 0 #000; }
+  .link.destaque strong, .link.destaque svg { color: #fff; }
+  .link.destaque span { color: #ffe1e2; }
+  .selo { border-radius: 0; font-size: 13px; letter-spacing: .4px; background: #111; color: #fff; padding: 3px 8px 1px; transform: rotate(-2deg); }
+  .link strong { font-family: var(--pixel); font-weight: 400; font-size: 21px; letter-spacing: .3px; text-transform: uppercase; }
+  footer a { color: var(--vermelho); }
+</style>
+
 <script src="../medir.js" data-pagina="links"></script>
 </head>
 <body>
@@ -127,9 +167,9 @@
 
 <main>
   <header class="perfil">
-    <img src="../img/logo.png" alt="Logo do Viral City" width="104" height="104">
-    <h1>VIRAL CITY</h1>
-    <p>Um jogo de construir um império na cidade enquanto agentes de IA produzem os vídeos das redes.</p>
+    <img src="../fabrica/img/logo-dark.png" alt="Logo da Fábrica de Conteúdo Dark" width="104" height="104">
+    <h1><span class="et branca">Fábrica de Conteúdo</span><span class="et vermelha">Dark</span></h1>
+    <p>Vídeos com IA pro YouTube e Instagram, sem aparecer. Agentes de IA fazem tudo, você só aprova.</p>
   </header>
 
   <ul class="links">

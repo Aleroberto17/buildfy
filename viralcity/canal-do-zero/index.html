@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Canal do zero · Viral City</title>
+<title>Canal do zero · Fábrica de Conteúdo</title>
 <meta name="description" content="Guia grátis: o que trava quase todo canal novo, o plano dos primeiros 30 dias e como colocar a IA pra fazer a parte pesada.">
-<meta property="og:title" content="Canal do zero: o guia grátis do Viral City">
+<meta property="og:title" content="Canal do zero: o guia grátis da Fábrica de Conteúdo">
 <meta property="og:description" content="Postar todo dia sem virar refém da edição. Baixe o PDF.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buildfy.tec.br/viralcity/canal-do-zero/">
@@ -13,11 +13,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b1d24">
-<link rel="icon" href="../img/logo.png">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="../fabrica/img/logo-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
   /* O guia "Canal do zero" pra baixar, nas cores do site do Viral City (../estilo.css). */
   :root {
@@ -77,11 +77,48 @@
   footer a:hover { text-decoration: underline; }
   @media (prefers-reduced-motion: reduce) { .botao { transition: none; } }
 </style>
+
+<!-- tema-colagem -->
+<style>
+  /* A COLAGEM DA FÁBRICA (preto, papel e vermelho, Anton e Poppins, etiquetas coladas, meio-tom), por cima do estilo de antes */
+  :root {
+    --fundo: #111111; --fundo-2: #1b1b1b; --fundo-3: #242424; --linha: #343434;
+    --laranja: #E5262E; --ambar: #E5262E; --amarelo: #FFFFFF; --branco: #FFFFFF; --verde: #E5262E;
+    --texto: #EDEAE2; --texto-suave: #B8B3A9; --papel: #F2F0EA; --vermelho: #E5262E;
+    --pixel: "Anton", Impact, "Arial Narrow", sans-serif;
+    --corpo: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { background: #111 radial-gradient(rgba(255,255,255,.06) 2px, transparent 2.4px) 0 0 / 14px 14px; }
+  .et { display: inline-block; font-family: var(--pixel); font-weight: 400; text-transform: uppercase; line-height: 1.08; padding: .1em .22em .04em;
+    box-shadow: 0 6px 0 rgba(0,0,0,.45); white-space: nowrap; }
+  .et.branca { background: #fff; color: #111; transform: rotate(-2deg); }
+  .et.vermelha { background: var(--vermelho); color: #fff; transform: rotate(2deg); margin-left: -4px; }
+  .et.papel { background: var(--papel); color: #111; transform: rotate(1.5deg); }
+</style>
+
+<style>
+  .marca img { border: 3px solid #fff; border-radius: 50%; image-rendering: auto; }
+  .marca span { font-size: 18px; text-shadow: none; display: flex; }
+  .presente { background: rgba(229,38,46,.1); border-color: var(--vermelho); border-radius: 0; }
+  .selo { font-family: var(--pixel); font-weight: 400; font-size: 17px; letter-spacing: .5px; background: var(--vermelho); color: #fff; padding: 6px 12px 3px; transform: rotate(-2deg); box-shadow: 5px 5px 0 #000; }
+  h1 { font-family: var(--pixel); font-weight: 400; text-transform: uppercase; letter-spacing: .3px; line-height: 1.15; }
+  h1 em { color: #fff; background: var(--vermelho); padding: 0 .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .paginas img { border-radius: 0; border-color: #000; box-shadow: 8px 8px 0 #000; }
+  .paginas img:nth-child(2) { border-color: #fff; }
+  .botao { font-family: var(--pixel); font-weight: 400; font-size: 24px; letter-spacing: .5px; color: #fff; background: var(--vermelho); border: 3px solid #000; border-radius: 0; box-shadow: 6px 6px 0 #000; }
+  .botao:hover, .botao:focus-visible { box-shadow: 8px 8px 0 #000; }
+  .botao:active { box-shadow: 2px 2px 0 #000; }
+  .bloco { border-radius: 0; border-color: #000; box-shadow: 6px 6px 0 #000; border-top: 4px solid var(--vermelho); }
+  .bloco h2 { font-size: 20px; letter-spacing: .4px; color: #fff; }
+  .bloco li::before { box-shadow: 3px 3px 0 #000; }
+  footer a { color: var(--vermelho); }
+</style>
+
 <script src="../medir.js" data-pagina="canal-do-zero"></script>
 </head>
 <body>
 <main>
-  <a class="marca" href="https://buildfy.tec.br/viralcity/"><img src="../img/logo.png" alt="" width="36" height="36"><span>VIRAL CITY</span></a>
+  <a class="marca" href="https://www.instagram.com/fabricadeconteudo.dark/"><img src="../fabrica/img/logo-dark.png" alt="" width="36" height="36"><span><span class="et branca">Fábrica de Conteúdo</span><span class="et vermelha">Dark</span></span></a>
 
   <p class="presente">🎁 Vimos que muita gente quer começar um canal novo, então preparamos um presente pra vocês.</p>
   <span class="selo">GUIA GRÁTIS · PDF</span>
@@ -94,7 +131,7 @@
     <img src="img/pagina-3.jpg" alt="" width="720" height="1280" loading="lazy">
   </div>
 
-  <a class="botao" data-medir="baixar_pdf" href="canal-do-zero-viralcity.pdf" download="Canal do zero - Viral City.pdf">
+  <a class="botao" data-medir="baixar_pdf" href="canal-do-zero-viralcity.pdf" download="Canal do zero - Fabrica de Conteudo.pdf">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>
     BAIXAR GRÁTIS
   </a>

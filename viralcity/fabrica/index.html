@@ -14,8 +14,8 @@
 <meta property="og:url" content="https://buildfy.tec.br/viralcity/fabrica/">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0b1d24">
-<link rel="icon" href="../img/logo.png">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/logo-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -242,6 +242,69 @@
   .estilos-sub { text-align: center; max-width: 760px; margin: 0 auto; color: rgba(255,255,255,.82); font-size: 17px; line-height: 1.6; }
   @media (max-width: 720px) { .estilos-grade { gap: 10px; } .estilos-grade figure { width: calc((100% - 10px) / 2); } .estilos-grade figcaption { font-size: 8px; } }
 </style>
+<!-- tema-colagem -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* ===== O VISUAL DO CANAL: a colagem editorial (preto, papel e vermelho) por cima do jeito da página da Fábrica ===== */
+  :root {
+    --fundo: #111111; --fundo-2: #1b1b1b; --fundo-3: #242424; --linha: #343434;
+    --laranja: #E5262E; --ambar: #E5262E; --amarelo: #FFFFFF; --branco: #FFFFFF;
+    --texto: #EDEAE2; --texto-suave: #B8B3A9; --papel: #F2F0EA; --vermelho: #E5262E;
+    --pixel: "Anton", Impact, "Arial Narrow", sans-serif;
+    --corpo: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { background: #111 radial-gradient(rgba(255,255,255,.06) 2px, transparent 2.4px) 0 0 / 14px 14px; }
+  a { color: var(--vermelho); }
+  ::selection { background: var(--vermelho); color: #fff; }
+
+  /* o topo e o rodapé */
+  .topo { background: rgba(17,17,17,.94); border-bottom: 3px solid #000; }
+  .marca img { image-rendering: auto; border: 0; border-radius: 50%; }
+  .marca span { font-family: var(--pixel); font-size: 20px; letter-spacing: .5px; text-transform: uppercase; }
+  .marca span b { background: var(--vermelho); color: #fff; padding: 0 6px; font-weight: 400; }
+
+  /* a letra: Anton em caixa alta, maior que a pixelada */
+  .selo { font-size: 17px; letter-spacing: .5px; background: var(--vermelho); color: #fff; padding: 6px 14px 4px; transform: rotate(-2deg); box-shadow: 5px 5px 0 #000; }
+  h2.tit { font-size: clamp(28px, 5.2vw, 46px); line-height: 1.08; text-transform: uppercase; color: #fff; letter-spacing: .3px; }
+  h2.tit em, h2.tit b { font-style: normal; color: var(--vermelho); }
+  .heroi h1 { font-size: clamp(34px, 7vw, 66px); line-height: 1.22; text-transform: uppercase; color: #fff; text-shadow: 6px 6px 0 #000; letter-spacing: .3px; }
+  .heroi h1 em { color: #fff; background: var(--vermelho); padding: .02em .16em 0; line-height: 1.32; box-decoration-break: clone; -webkit-box-decoration-break: clone; text-shadow: none; }
+  .brilho { background: radial-gradient(60% 55% at 50% 30%, rgba(229,38,46,.18), transparent 70%); }
+
+  /* a VSL e as telas: papel branco colado com fita */
+  .monitor { background: var(--papel); border: 0; padding: 12px; box-shadow: 14px 14px 0 #000; transform: rotate(-.6deg); }
+  .monitor::after { content: ""; position: absolute; left: 50%; top: -16px; width: 150px; height: 34px; margin-left: -75px; background: rgba(235,230,215,.85); transform: rotate(-4deg); box-shadow: 0 2px 4px rgba(0,0,0,.25); }
+  .monitor .rotulo-monitor { font-size: 14px; background: var(--vermelho); color: #fff; }
+
+  /* os botões: a etiqueta vermelha com sombra dura */
+  .botao { font-family: var(--pixel); font-size: 20px; letter-spacing: .5px; text-transform: uppercase; color: #fff; background: var(--vermelho);
+    border: 3px solid #000; box-shadow: 6px 6px 0 #000; }
+  .botao:hover { box-shadow: 8px 8px 0 #000; }
+  .acao .botao { font-size: 24px; padding: 16px 30px 14px; }
+  .botao-pequeno { font-size: 16px !important; }
+  .botao.breve { background: var(--fundo-3); color: var(--texto-suave); box-shadow: 4px 4px 0 #000; }
+  .som { font-family: var(--pixel); font-size: 22px; text-transform: uppercase; color: #fff; background: var(--vermelho); border: 3px solid #000; box-shadow: 6px 6px 0 #000; }
+  .confianca span::before { color: var(--vermelho); }
+
+  /* a faixa que corre: papel com letra preta */
+  .faixa { background: var(--papel); color: #111; border-color: #000; }
+  .faixa .trilho { font-size: 22px; }
+  .faixa .trilho span::after { color: var(--vermelho); }
+
+  /* os cartões: papel escuro com a borda de cima vermelha e sombra dura */
+  .regra, .etapa, .fluxo li, .rede { background: var(--fundo-2); border-color: #000; box-shadow: 6px 6px 0 #000; }
+  .regra { border-top-color: var(--vermelho); }
+  .etapa .bola { font-size: 22px; color: #fff; background: var(--vermelho); border-color: #000; box-shadow: 3px 3px 0 #000; }
+  .etapa:hover, .janela:hover { border-color: var(--vermelho); }
+  .fluxo li b, .tela-texto .etiqueta-tela { font-size: 16px; letter-spacing: .4px; color: var(--vermelho); text-transform: uppercase; }
+  .tela-texto li::before { background: var(--vermelho); }
+  .janela { background: var(--papel); border: 0; padding: 8px; box-shadow: 10px 10px 0 #000; }
+  .janela .barra { background: #e4e0d6; }
+  .janela .barra b { color: #555; }
+  .fone { background: #111; border-color: #fff; box-shadow: 8px 8px 0 #000; }
+  .legenda-pixel { font-size: 14px; letter-spacing: .3px; }
+</style>
+
 <!-- O PIXEL DA META (17/11/2026, pro tráfego pago): "Fábrica de Conteúdo", 2601205323715303, na conta CA#1. Aqui ele marca só a visita
      (PageView). A ida ao checkout (InitiateCheckout), o pagamento (AddPaymentInfo) e a compra (Purchase) quem manda é a Kirvano, pelo
      mesmo pixel cadastrado no produto (Pixels de rastreamento); marcar o clique aqui também contaria a ida ao checkout duas vezes. -->
@@ -255,13 +318,24 @@ fbq('track', 'PageView');
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2601205323715303&ev=PageView&noscript=1"></noscript>
 <script src="../medir.js" data-pagina="fabrica"></script>
 <script src="../vsl-player.js"></script>
+
+<style>
+  /* o resto da página, por cima das regras dela */
+  .barra-compra { background: rgba(17,17,17,.96) !important; border-top: 3px solid var(--vermelho) !important; }
+  .barra-compra .txt { font-family: var(--pixel); font-size: 17px; letter-spacing: .4px; text-transform: uppercase; }
+  .rodape { border-top: 3px solid #000; }
+  /* as etiquetas pequenas que eram da letra pixelada (8 a 9 px): em Anton nesse tamanho viravam um risco branco */
+  .postos li b { font-size: 15px; letter-spacing: .4px; color: var(--vermelho); }
+  .precisa .custo { font-size: 14px; letter-spacing: .3px; }
+  .estilos-grade figcaption { font-size: 14px; letter-spacing: .3px; }
+</style>
 </head>
 <body class="travada">
 
 <header class="topo">
-  <a class="marca" href="../">
-    <img src="../img/logo.png" alt="" width="40" height="40">
-    <span>VIRAL CITY</span>
+  <a class="marca" href="https://www.instagram.com/fabricadeconteudo.dark/" target="_blank" rel="noopener" data-medir="instagram_topo">
+    <img src="img/logo-dark.png" alt="" width="40" height="40">
+    <span>Fábrica de Conteúdo <b>Dark</b></span>
   </a>
   <a class="botao botao-pequeno" href="#oferta" data-medir="ver_oferta">Quero a Fábrica</a>
 </header>
@@ -274,7 +348,7 @@ fbq('track', 'PageView');
     <h1 class="revela">Seu canal com vídeo novo todo dia. <em>Sem gravar, sem editar, sem aparecer.</em></h1>
     <p class="lead revela">Você escolhe o assunto. A Fábrica pesquisa, escreve, narra, monta e posta. <b>Você só aprova.</b></p>
     <div class="monitor revela">
-      <video id="vsl" src="midia/vsl-nova.mp4" poster="midia/vsl-nova.jpg" muted playsinline autoplay loop preload="metadata" aria-label="Vídeo de apresentação da Fábrica de Conteúdo"></video>
+      <video id="vsl" src="midia/vsl-colagem.mp4" poster="midia/vsl-colagem.jpg" muted playsinline autoplay loop preload="metadata" aria-label="Vídeo de apresentação da Fábrica de Conteúdo"></video>
       <button class="som" id="som" type="button">▶ Toque pra ouvir</button>
     </div>
     <p class="trava-aviso">Toque em <b>"Toque pra ouvir"</b> e assista para garantir seu acesso à Fábrica.</p>
@@ -587,7 +661,7 @@ fbq('track', 'PageView');
 </main>
 
 <footer class="rodape">
-  <p>Viral City · construindo em público</p>
+  <p>Fábrica de Conteúdo Dark · vídeos com IA sem aparecer</p>
   <p><a href="https://www.instagram.com/fabricadeconteudo.dark/" target="_blank" rel="noopener" data-medir="instagram_rodape">instagram.com/fabricadeconteudo.dark</a></p>
   <p><a href="termos.html" data-medir="termos_rodape">Termos de uso</a></p>
 </footer>
